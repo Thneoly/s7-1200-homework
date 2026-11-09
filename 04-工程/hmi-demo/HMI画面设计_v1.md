@@ -6,6 +6,9 @@
 
 ## 0. 设备与连接
 1. TIA 打开 HydHMI_v1.0 → 添加新设备 → HMI → **KTP700 Basic PN**（WinCC Basic 免费）
+   ⚠️ **必须 Basic，别选 Comfort！**（2026-11-09 实证：TP700 Comfort 下组态/编译全绿，但"开始仿真"按钮灰色——
+   Comfort 面板属于 WinCC Comfort 授权范围，STEP 7 Professional 只自带 WinCC Basic。
+   误选的补救：右键设备 → 更改设备 → KTP700 Basic，配置自动迁移）
 2. HMI"连接"表新建 HMI_连接_1 → PLC = PLC_1
 3. （规范起见）设备和网络里 PROFINET 连线
 
