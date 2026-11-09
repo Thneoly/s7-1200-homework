@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "page_index": 0
+  },
+  "choices": [
+    {
+      "message": {
+        "content": "(a) $0 \\in S;$\n\n(b) If $x \\in S$ then $x + 1 \\in S$ and $x - 1 \\in S$; and\n\n(c) If $x \\in S$ and $x \\notin \\{0,1\\}$, then $\\frac{1}{x(x - 1)} \\in S$."
+      }
+    }
+  ],
+  "ocr": {
+    "coordinate_space": "processed_image",
+    "mode": "ocr_only",
+    "image_width": 517,
+    "image_height": 141,
+    "blocks": [
+      {
+        "order": 0,
+        "label": "text",
+        "bbox": [
+          8,
+          8,
+          125,
+          41
+        ],
+        "regions": [
+          [
+            8,
+            8,
+            125,
+            41
+          ]
+        ],
+        "content": "(a) $0 \\in S;$",
+        "status": "ok",
+        "inline_formula_mixed": false
+      },
+      {
+        "order": 1,
+        "label": "text",
+        "bbox": [
+          0,
+          51,
+          517,
+          137
+        ],
+        "regions": [
+          [
+            0,
+            51,
+            517,
+            137
+          ]
+        ],
+        "content": "(b) If $x \\in S$ then $x + 1 \\in S$ and $x - 1 \\in S$; and\n\n(c) If $x \\in S$ and $x \\notin \\{0,1\\}$, then $\\frac{1}{x(x - 1)} \\in S$.",
+        "status": "ok",
+        "inline_formula_mixed": false
+      }
+    ],
+    "rotation": {
+      "enabled": true,
+      "applied": false,
+      "predicted_angle": null,
+      "predicted_score": null,
+      "confirmed": null,
+      "orientation_angle": 0,
+      "deskew_angle": 0.0,
+      "total_angle": 0.0,
+      "skipped_reason": "gated"
+    }
+  },
+  "usage": {
+    "prompt_tokens": 514,
+    "completion_tokens": 90,
+    "total_tokens": 604
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "input",
+  "image_width": 517,
+  "image_height": 141,
+  "source": {
+    "type": "image",
+    "path": "C:\\Users\\45110\\AppData\\Local\\Temp\\ocrsvc-1794024583567\\input.png",
+    "relative_path": "input.png",
+    "raw_image_id": "input",
+    "original_stem": "input",
+    "page_index": null
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        8,
+        8,
+        125,
+        41
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "(a) $0 \\in S;$",
+      "raw_content": "(a)  \\( 0 \\in S; \\)",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "text",
+      "order": 1,
+      "bbox": [
+        0,
+        51,
+        517,
+        137
+      ],
+      "crop_filename": "001_text.png",
+      "status": "ok",
+      "content": "(b) If $x \\in S$ then $x + 1 \\in S$ and $x - 1 \\in S$; and\n\n(c) If $x \\in S$ and $x \\notin \\{0,1\\}$, then $\\frac{1}{x(x - 1)} \\in S$.",
+      "raw_content": "(b) If \\( x \\in S \\) then \\( x + 1 \\in S \\) and \\( x - 1 \\in S \\); and  \n(c) If \\( x \\in S \\) and \\( x \\notin \\{0,1\\} \\), then \\( \\frac{1}{x(x - 1)} \\in S \\).",
+      "inline_formula_mixed": false,
+      "output_token_count": 77
+    }
+  ],
+  "markdown": "(a) $0 \\in S;$\n\n(b) If $x \\in S$ then $x + 1 \\in S$ and $x - 1 \\in S$; and\n\n(c) If $x \\in S$ and $x \\notin \\{0,1\\}$, then $\\frac{1}{x(x - 1)} \\in S$.",
+  "result_stage": "infer_final"
+}

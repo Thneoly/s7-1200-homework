@@ -1,0 +1,2 @@
+image_id,status,page_total_wall_sec,layout_stage_sec,extract_prep_sec,extract_infer_sec,post_process_sec,queue_wait_sec,num_blocks,num_vlm_blocks,num_failed_blocks,output_chars,tts_blocks,tts_multi_candidate,tts_rm_used,tts_rm_changed,tts_rm_sec,tts_sample_sec,tts_render_sec,tts_forward_sec,adaptive_blocks,adaptive_rounds_total,adaptive_passed,adaptive_exhausted,adaptive_rm_calls,error
+input,ok,27.216863,0.0,0.012063,27.198594,0.003086,0.0,6,6,0,2542,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,

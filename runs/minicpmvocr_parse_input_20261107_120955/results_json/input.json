@@ -1,0 +1,113 @@
+{
+  "image_id": "input",
+  "image_width": 1928,
+  "image_height": 1040,
+  "source": {
+    "type": "image",
+    "path": "C:\\Users\\45110\\AppData\\Local\\Temp\\ocrsvc-1794024594796\\input.png",
+    "relative_path": "input.png",
+    "raw_image_id": "input",
+    "original_stem": "input",
+    "page_index": null
+  },
+  "crop_blocks": [
+    {
+      "label": "text",
+      "order": 0,
+      "bbox": [
+        0,
+        3,
+        654,
+        20
+      ],
+      "crop_filename": "000_text.png",
+      "status": "ok",
+      "content": "Siemens - D:PLCs7-1200-homework04-工程HydProgramTemplate_V18HydProgramTemplate_V18",
+      "raw_content": "Siemens - D:PLCs7-1200-homework04-工程HydProgramTemplate_V18HydProgramTemplate_V18",
+      "inline_formula_mixed": false,
+      "output_token_count": 35
+    },
+    {
+      "label": "number",
+      "order": 1,
+      "bbox": [
+        1870,
+        4,
+        1920,
+        19
+      ],
+      "crop_filename": "001_number.png",
+      "status": "ok",
+      "content": "_ X",
+      "raw_content": "_ X",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        7,
+        28,
+        504,
+        45
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "项目(P) 编辑(E) 视图(V) 插入(I) 在线(O) 选项(N) 工具(T) 窗口(W) 帮助(H)",
+      "raw_content": "项目(P) 编辑(E) 视图(V) 插入(I) 在线(O) 选项(N) 工具(T) 窗口(W) 帮助(H)",
+      "inline_formula_mixed": false,
+      "output_token_count": 36
+    },
+    {
+      "label": "table",
+      "order": 3,
+      "bbox": [
+        0,
+        41,
+        1922,
+        1027
+      ],
+      "crop_filename": "003_table.png",
+      "status": "ok",
+      "content": "<table><tr><td>项目树</td><td colspan=\"4\">HydProgramTemplate_V18 PLC_1 [CPU 1214C DC/DC/DC] 程序块 Main [OB1]</td></tr><tr><td>设备</td><td></td><td></td><td></td><td></td></tr><tr><td>HydProgramTemplate_V18</td><td>Main</td><td>数据类型</td><td>默认值</td><td>注释</td></tr><tr><td>添加新设备</td><td></td><td>Input</td><td>Bool</td><td>Initial call of this OB</td></tr><tr><td>设备和网络</td><td></td><td>Initial_Call</td><td>Bool</td><td>=True, if remanent data are available</td></tr><tr><td>PLC_1 [CPU 1214C DC/DC/DC]</td><td>Remanence</td><td></td><td></td><td></td></tr><tr><td>设备组态</td><td>Temp</td><td>Array[1..2] of*type...</td><td></td><td></td></tr><tr><td>在线和诊断</td><td>tempCirin</td><td>Array[1..3] of*type...</td><td></td><td></td></tr><tr><td>程序块</td><td>tempMainin</td><td>Array[1..2] of*type...</td><td></td><td></td></tr><tr><td>添加新块</td><td>tempCirOut</td><td>Array[1..2] of*type...</td><td></td><td></td></tr><tr><td>Main [OB1]</td><td>tempMainOut</td><td>Array[1..3] of*type...</td><td></td><td></td></tr><tr><td>FC_AnalogScale [FC1]</td><td>Constant</td><td></td><td></td><td></td></tr><tr><td>FC_Indicators [FC2]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_HydraulicSystem [FB6]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_MotorControl [FB1]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_PumpGroup [FB2]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_SystemSequence [FB5]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_TankControl [FB3]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_ValveControl [FB4]</td><td></td><td></td><td></td><td></td></tr><tr><td>hydDB [DB1]</td><td colspan=\"4\">段2: 顶层调用 (单背表 DB)</td></tr><tr><td>工艺对象</td><td colspan=\"4\">systemRun := &quot;systemRun&quot;, localRemote := &quot;localRemote&quot;, mainPressure := &quot;mainPressure&quot;, cirPressure := &quot;cirPressure&quot;, tempHHSwitch := &quot;tempHH&quot;, levelLLSwitch := &quot;levelLL&quot;, ledTest := &quot;ledTest&quot;, heaterMCC := &quot;heaterMCC&quot;, heaterFeedback := &quot;heaterFeedback&quot;, tempRaw := &quot;temp&quot;, levelRaw := &quot;level&quot;, cirPumpIn := #tempCirIn, mainPumpIn := #tempMainIn, cirPumpOut =&gt; #tempCirOut, mainPumpOut =&gt; #tempMainOut);</td></tr><tr><td>详细视图</td><td colspan=\"4\">// ____________ 段3: 输出映射 (接口 -- 全局)</td></tr><tr><td>名称</td><td>地址</td><td></td><td></td><td></td></tr></table>",
+      "raw_content": "<otsl><fcel>项目树<fcel>HydProgramTemplate_V18 PLC_1 [CPU 1214C DC/DC/DC] 程序块 Main [OB1]<lcel><lcel><lcel><nl><fcel>设备<ecel><ecel><ecel><ecel><nl><fcel>HydProgramTemplate_V18<fcel>Main<fcel>数据类型<fcel>默认值<fcel>注释<nl><fcel>添加新设备<ecel><fcel>Input<fcel>Bool<fcel>Initial call of this OB<nl><fcel>设备和网络<ecel><fcel>Initial_Call<fcel>Bool<fcel>=True, if remanent data are available<nl><fcel>PLC_1 [CPU 1214C DC/DC/DC]<fcel>Remanence<ecel><ecel><ecel><nl><fcel>设备组态<fcel>Temp<fcel>Array[1..2] of*type...<ecel><ecel><nl><fcel>在线和诊断<fcel>tempCirin<fcel>Array[1..3] of*type...<ecel><ecel><nl><fcel>程序块<fcel>tempMainin<fcel>Array[1..2] of*type...<ecel><ecel><nl><fcel>添加新块<fcel>tempCirOut<fcel>Array[1..2] of*type...<ecel><ecel><nl><fcel>Main [OB1]<fcel>tempMainOut<fcel>Array[1..3] of*type...<ecel><ecel><nl><fcel>FC_AnalogScale [FC1]<fcel>Constant<ecel><ecel><ecel><nl><fcel>FC_Indicators [FC2]<ecel><ecel><ecel><ecel><nl><fcel>FB_HydraulicSystem [FB6]<ecel><ecel><ecel><ecel><nl><fcel>FB_MotorControl [FB1]<ecel><ecel><ecel><ecel><nl><fcel>FB_PumpGroup [FB2]<ecel><ecel><ecel><ecel><nl><fcel>FB_SystemSequence [FB5]<ecel><ecel><ecel><ecel><nl><fcel>FB_TankControl [FB3]<ecel><ecel><ecel><ecel><nl><fcel>FB_ValveControl [FB4]<ecel><ecel><ecel><ecel><nl><fcel>hydDB [DB1]<fcel>段2: 顶层调用 (单背表 DB)<lcel><lcel><lcel><nl><fcel>工艺对象<fcel>systemRun := \"systemRun\", localRemote := \"localRemote\", mainPressure := \"mainPressure\", cirPressure := \"cirPressure\", tempHHSwitch := \"tempHH\", levelLLSwitch := \"levelLL\", ledTest := \"ledTest\", heaterMCC := \"heaterMCC\", heaterFeedback := \"heaterFeedback\", tempRaw := \"temp\", levelRaw := \"level\", cirPumpIn := #tempCirIn, mainPumpIn := #tempMainIn, cirPumpOut => #tempCirOut, mainPumpOut => #tempMainOut);<lcel><lcel><lcel><nl><fcel>详细视图<fcel>// ____________ 段3: 输出映射 (接口 -- 全局)<lcel><lcel><lcel><nl><fcel>名称<fcel>地址<ecel><ecel><ecel><nl></otsl>",
+      "inline_formula_mixed": false,
+      "output_token_count": 550
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        35,
+        1007,
+        389,
+        1027
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "Portal 视图 总览 Main (OB1)",
+      "raw_content": "Portal 视图 总览 Main (OB1)",
+      "inline_formula_mixed": false,
+      "output_token_count": 12
+    },
+    {
+      "label": "footer",
+      "order": 5,
+      "bbox": [
+        1561,
+        1007,
+        1924,
+        1028
+      ],
+      "crop_filename": "005_footer.png",
+      "status": "ok",
+      "content": "已通过地址 IP=192.168.0.1 连接到 P...",
+      "raw_content": "已通过地址 IP=192.168.0.1 连接到 P...",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    }
+  ],
+  "markdown": "Siemens - D:PLCs7-1200-homework04-工程HydProgramTemplate_V18HydProgramTemplate_V18\n\n项目(P) 编辑(E) 视图(V) 插入(I) 在线(O) 选项(N) 工具(T) 窗口(W) 帮助(H)\n\n<table><tr><td>项目树</td><td colspan=\"4\">HydProgramTemplate_V18 PLC_1 [CPU 1214C DC/DC/DC] 程序块 Main [OB1]</td></tr><tr><td>设备</td><td></td><td></td><td></td><td></td></tr><tr><td>HydProgramTemplate_V18</td><td>Main</td><td>数据类型</td><td>默认值</td><td>注释</td></tr><tr><td>添加新设备</td><td></td><td>Input</td><td>Bool</td><td>Initial call of this OB</td></tr><tr><td>设备和网络</td><td></td><td>Initial_Call</td><td>Bool</td><td>=True, if remanent data are available</td></tr><tr><td>PLC_1 [CPU 1214C DC/DC/DC]</td><td>Remanence</td><td></td><td></td><td></td></tr><tr><td>设备组态</td><td>Temp</td><td>Array[1..2] of*type...</td><td></td><td></td></tr><tr><td>在线和诊断</td><td>tempCirin</td><td>Array[1..3] of*type...</td><td></td><td></td></tr><tr><td>程序块</td><td>tempMainin</td><td>Array[1..2] of*type...</td><td></td><td></td></tr><tr><td>添加新块</td><td>tempCirOut</td><td>Array[1..2] of*type...</td><td></td><td></td></tr><tr><td>Main [OB1]</td><td>tempMainOut</td><td>Array[1..3] of*type...</td><td></td><td></td></tr><tr><td>FC_AnalogScale [FC1]</td><td>Constant</td><td></td><td></td><td></td></tr><tr><td>FC_Indicators [FC2]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_HydraulicSystem [FB6]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_MotorControl [FB1]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_PumpGroup [FB2]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_SystemSequence [FB5]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_TankControl [FB3]</td><td></td><td></td><td></td><td></td></tr><tr><td>FB_ValveControl [FB4]</td><td></td><td></td><td></td><td></td></tr><tr><td>hydDB [DB1]</td><td colspan=\"4\">段2: 顶层调用 (单背表 DB)</td></tr><tr><td>工艺对象</td><td colspan=\"4\">systemRun := &quot;systemRun&quot;, localRemote := &quot;localRemote&quot;, mainPressure := &quot;mainPressure&quot;, cirPressure := &quot;cirPressure&quot;, tempHHSwitch := &quot;tempHH&quot;, levelLLSwitch := &quot;levelLL&quot;, ledTest := &quot;ledTest&quot;, heaterMCC := &quot;heaterMCC&quot;, heaterFeedback := &quot;heaterFeedback&quot;, tempRaw := &quot;temp&quot;, levelRaw := &quot;level&quot;, cirPumpIn := #tempCirIn, mainPumpIn := #tempMainIn, cirPumpOut =&gt; #tempCirOut, mainPumpOut =&gt; #tempMainOut);</td></tr><tr><td>详细视图</td><td colspan=\"4\">// ____________ 段3: 输出映射 (接口 -- 全局)</td></tr><tr><td>名称</td><td>地址</td><td></td><td></td><td></td></tr></table>\n\nPortal 视图 总览 Main (OB1)",
+  "result_stage": "infer_final"
+}

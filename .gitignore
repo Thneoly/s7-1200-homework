@@ -1,0 +1,30 @@
+# ---- 会话/日志 ----
+.claude_tmp/
+*.log
+run_all_log.txt
+ap18_path.txt
+
+# ---- 视频资产：只留文字成果，二进制不入库（约 4.6GB）----
+video_cache/*
+!video_cache/转写全文.md
+!video_cache/视频考古_结论.md
+!video_cache/asr_*.txt
+!video_cache/playlist.m3u8
+!video_cache/seg_urls.txt
+!video_cache/skim_frames/
+!video_cache/skim_frames/**
+
+# ---- 大模型/环境（可重建，不入库）----
+models/
+
+# ---- 杂物 ----
+%SystemDrive%/
+Thumbs.db
+desktop.ini
+~$*
+
+# ---- TIA 工程内部可再生目录与锁 ----
+**/IM/
+**/TMP/
+**/Logs/
+**/*.lock

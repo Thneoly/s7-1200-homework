@@ -1,0 +1,97 @@
+{
+ "elapsed_sec": 21.5,
+ "finish": "ok",
+ "granularity": "region",
+ "markdown": "转至在线 转至离线 在项目中搜索>\r\n\r\n<table><tr><td>址</td><td>显示格式</td><td>监视值</td><td>使用触发器监视</td><td>使用触发器进行修改</td><td>修改值</td><td>注释</td><td>变量注释</td><td></td></tr><tr><td>0.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：操作台启动液压系统</td><td></td></tr><tr><td>0.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台操作</td><td></td></tr><tr><td>0.2</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：主管器压力正常</td><td></td></tr><tr><td>0.3</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：循环系统压力正常</td><td></td></tr><tr><td>0.4</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐温度高高</td><td></td></tr><tr><td>0.5</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐液位低低</td><td></td></tr><tr><td>0.6</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台灯测试</td><td></td></tr><tr><td>1.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：加热器 MCC 准备好</td><td></td></tr><tr><td>1.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：加热器运行正常反横</td><td></td></tr><tr><td>W12</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>10000</td><td></td><td>油箱温度</td><td></td></tr><tr><td>W14</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>18000</td><td></td><td>油箱液位</td><td></td></tr><tr><td></td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察：状态机状态</td><td></td></tr><tr><td></td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td></td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td></td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td></td><td>布尔型</td><td>TRUE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td>2.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>1：运行电机</td><td></td></tr></table>\r\n\r\nC DC/DC/DC] ▶ 监控与强制表 ▶ 泵物理仿真\r\n\r\n_X",
+ "pages": [
+  {
+   "blocks": [
+    {
+     "bbox": [
+      0,
+      8,
+      647,
+      31
+     ],
+     "content": "转至在线 转至离线 在项目中搜索>",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 0,
+     "regions": [
+      [
+       0,
+       8,
+       647,
+       31
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      0,
+      32,
+      1560,
+      471
+     ],
+     "content": "<table><tr><td>址</td><td>显示格式</td><td>监视值</td><td>使用触发器监视</td><td>使用触发器进行修改</td><td>修改值</td><td>注释</td><td>变量注释</td><td></td></tr><tr><td>0.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：操作台启动液压系统</td><td></td></tr><tr><td>0.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台操作</td><td></td></tr><tr><td>0.2</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：主管器压力正常</td><td></td></tr><tr><td>0.3</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：循环系统压力正常</td><td></td></tr><tr><td>0.4</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐温度高高</td><td></td></tr><tr><td>0.5</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐液位低低</td><td></td></tr><tr><td>0.6</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台灯测试</td><td></td></tr><tr><td>1.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：加热器 MCC 准备好</td><td></td></tr><tr><td>1.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：加热器运行正常反横</td><td></td></tr><tr><td>W12</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>10000</td><td></td><td>油箱温度</td><td></td></tr><tr><td>W14</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>18000</td><td></td><td>油箱液位</td><td></td></tr><tr><td></td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察：状态机状态</td><td></td></tr><tr><td></td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td></td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td></td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td></td><td>布尔型</td><td>TRUE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td><td></td></tr><tr><td>2.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>1：运行电机</td><td></td></tr></table>",
+     "inline_formula_mixed": false,
+     "label": "table",
+     "order": 1,
+     "regions": [
+      [
+       0,
+       32,
+       1560,
+       471
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      0,
+      462,
+      297,
+      480
+     ],
+     "content": "C DC/DC/DC] ▶ 监控与强制表 ▶ 泵物理仿真",
+     "inline_formula_mixed": false,
+     "label": "vision_footnote",
+     "order": 2,
+     "regions": [
+      [
+       0,
+       462,
+       297,
+       480
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1271,
+      463,
+      1342,
+      479
+     ],
+     "content": "_X",
+     "inline_formula_mixed": false,
+     "label": "vision_footnote",
+     "order": 3,
+     "regions": [
+      [
+       1271,
+       463,
+       1342,
+       479
+      ]
+     ],
+     "status": "ok"
+    }
+   ],
+   "page_index": 0
+  }
+ ]
+}

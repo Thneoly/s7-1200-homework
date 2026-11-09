@@ -1,0 +1,118 @@
+{
+ "elapsed_sec": 37.6,
+ "finish": "ok",
+ "granularity": "block",
+ "markdown": "<table><tr><td>i</td><td>名称</td><td>地址</td><td>显示格式</td><td>监视值</td><td>使用触发器监视</td><td>使用触发器进行修改</td><td>修改值</td><td>注释</td><td>变量注释</td></tr><tr><td>1</td><td>&quot;systemRun&quot;</td><td>%I0.0</td><td>布尔型</td><td>TRUE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：操作台启动液压系统</td></tr><tr><td>2</td><td>&quot;localRemote&quot;</td><td>%I0.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台操作</td></tr><tr><td>3</td><td>&quot;mainPressure&quot;</td><td>%I0.2</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：主管路压力正常</td></tr><tr><td>4</td><td>&quot;cirPressure&quot;</td><td>%I0.3</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：循环系统压力正常</td></tr><tr><td>5</td><td>&quot;tempHH&quot;</td><td>%I0.4</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐温度高高</td></tr><tr><td>6</td><td>&quot;levelLL&quot;</td><td>%I0.5</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐液位低低</td></tr><tr><td>7</td><td>&quot;ledTest&quot;</td><td>%I0.6</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台灯测试</td></tr><tr><td>8</td><td>&quot;heaterMCC&quot;</td><td>%I1.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：加热器 MCC 准备好</td></tr><tr><td>9</td><td>&quot;heaterFeedback&quot;</td><td>%I1.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：加热器运行正常反馈</td></tr><tr><td>10</td><td>&quot;temp&quot;</td><td>%IW12</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>10000</td><td></td><td>油箱温度</td></tr><tr><td>11</td><td>&quot;level&quot;</td><td>%IW14</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>18000</td><td></td><td>油箱液位</td></tr><tr><td>12</td><td>&quot;hydDB*.sysState</td><td>-</td><td>带符号十进制</td><td>90</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察：状态机状态</td></tr><tr><td>13</td><td>&quot;hydDB*.tempValue</td><td>-</td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>14</td><td>&quot;hydDB*.levelValue</td><td>-</td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>15</td><td>&quot;hydDB*.tempHHinterlock</td><td>-</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>16</td><td>&quot;hydDB*.levelLLinterlock</td><td>-</td><td>布尔型</td><td>TRUE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>17</td><td>&quot;cirPump1Out&quot;.Run</td><td>%Q2.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>1：运行电机</td></tr><tr><td colspan=\"10\">HydProgramTemplate_V18 PLC_1 [CPU 1214C DC/DC/DC] 监控与强制表 · 泵物理仿真</td></tr><tr><td colspan=\"10\"></td></tr><tr><td>i</td><td>名称</td><td>地址</td><td>显示格式</td><td>监视值</td><td>修改值</td><td colspan=\"2\">注释</td><td>变量注释</td><td></td></tr><tr><td>1</td><td>&quot;cirPump1in&quot;.MCC</td><td>%I2.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>2</td><td>&quot;cirPump1in&quot;.Valve</td><td>%I2.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>3</td><td>&quot;cirPump1in&quot;.Stop</td><td>%I2.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>4</td><td>&quot;cirPump1in&quot;.Feedback</td><td>%I2.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>5</td><td>&quot;cirPump2in&quot;.MCC</td><td>%I4.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>6</td><td>&quot;cirPump2in&quot;.Valve</td><td>%I4.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>7</td><td>&quot;cirPump2in&quot;.Stop</td><td>%I4.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>8</td><td>&quot;cirPump2in&quot;.Feedback</td><td>%I4.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>9</td><td>&quot;mainPump1in&quot;.MCC</td><td>%I6.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>10</td><td>&quot;mainPump1in&quot;.Valve</td><td>%I6.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>11</td><td>&quot;mainPump1in&quot;.Stop</td><td>%I6.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>12</td><td>&quot;mainPump1in&quot;.Feedback</td><td>%I6.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>13</td><td>&quot;mainPump2in&quot;.MCC</td><td>%I8.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>14</td><td>&quot;mainPump2in&quot;.Valve</td><td>%I8.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>15</td><td>&quot;mainPump2in&quot;.Stop</td><td>%I8.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>16</td><td>&quot;mainPump2in&quot;.Feedback</td><td>%I8.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>17</td><td>&quot;mainPump3in&quot;.MCC</td><td>%I10.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>18</td><td>&quot;mainPump3in&quot;.Valve</td><td>%I10.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>19</td><td>&quot;mainPump3in&quot;.Stop</td><td>%I10.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>20</td><td>&quot;mainPump3in&quot;.Feedback</td><td>%I10.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr></table>",
+ "pages": [
+  {
+   "blocks": [
+    {
+     "bbox": [
+      1871,
+      4,
+      1920,
+      19
+     ],
+     "content": "_ X",
+     "inline_formula_mixed": false,
+     "label": "number",
+     "order": 0,
+     "regions": [
+      [
+       1871,
+       4,
+       1920,
+       19
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      0,
+      3,
+      1924,
+      991
+     ],
+     "content": "<table><tr><td>i</td><td>名称</td><td>地址</td><td>显示格式</td><td>监视值</td><td>使用触发器监视</td><td>使用触发器进行修改</td><td>修改值</td><td>注释</td><td>变量注释</td></tr><tr><td>1</td><td>&quot;systemRun&quot;</td><td>%I0.0</td><td>布尔型</td><td>TRUE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：操作台启动液压系统</td></tr><tr><td>2</td><td>&quot;localRemote&quot;</td><td>%I0.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台操作</td></tr><tr><td>3</td><td>&quot;mainPressure&quot;</td><td>%I0.2</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：主管路压力正常</td></tr><tr><td>4</td><td>&quot;cirPressure&quot;</td><td>%I0.3</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：循环系统压力正常</td></tr><tr><td>5</td><td>&quot;tempHH&quot;</td><td>%I0.4</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐温度高高</td></tr><tr><td>6</td><td>&quot;levelLL&quot;</td><td>%I0.5</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：油罐液位低低</td></tr><tr><td>7</td><td>&quot;ledTest&quot;</td><td>%I0.6</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：操作台灯测试</td></tr><tr><td>8</td><td>&quot;heaterMCC&quot;</td><td>%I1.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>TRUE</td><td></td><td>1：加热器 MCC 准备好</td></tr><tr><td>9</td><td>&quot;heaterFeedback&quot;</td><td>%I1.1</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td>FALSE</td><td></td><td>1：加热器运行正常反馈</td></tr><tr><td>10</td><td>&quot;temp&quot;</td><td>%IW12</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>10000</td><td></td><td>油箱温度</td></tr><tr><td>11</td><td>&quot;level&quot;</td><td>%IW14</td><td>带符号十进制</td><td>0</td><td>永久</td><td>永久</td><td>18000</td><td></td><td>油箱液位</td></tr><tr><td>12</td><td>&quot;hydDB*.sysState</td><td>-</td><td>带符号十进制</td><td>90</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察：状态机状态</td></tr><tr><td>13</td><td>&quot;hydDB*.tempValue</td><td>-</td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>14</td><td>&quot;hydDB*.levelValue</td><td>-</td><td>浮点数</td><td>0.0</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>15</td><td>&quot;hydDB*.tempHHinterlock</td><td>-</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>16</td><td>&quot;hydDB*.levelLLinterlock</td><td>-</td><td>布尔型</td><td>TRUE</td><td>永久</td><td>永久</td><td></td><td></td><td>调试观察</td></tr><tr><td>17</td><td>&quot;cirPump1Out&quot;.Run</td><td>%Q2.0</td><td>布尔型</td><td>FALSE</td><td>永久</td><td>永久</td><td></td><td></td><td>1：运行电机</td></tr><tr><td colspan=\"10\">HydProgramTemplate_V18 PLC_1 [CPU 1214C DC/DC/DC] 监控与强制表 · 泵物理仿真</td></tr><tr><td colspan=\"10\"></td></tr><tr><td>i</td><td>名称</td><td>地址</td><td>显示格式</td><td>监视值</td><td>修改值</td><td colspan=\"2\">注释</td><td>变量注释</td><td></td></tr><tr><td>1</td><td>&quot;cirPump1in&quot;.MCC</td><td>%I2.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>2</td><td>&quot;cirPump1in&quot;.Valve</td><td>%I2.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>3</td><td>&quot;cirPump1in&quot;.Stop</td><td>%I2.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>4</td><td>&quot;cirPump1in&quot;.Feedback</td><td>%I2.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>5</td><td>&quot;cirPump2in&quot;.MCC</td><td>%I4.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>6</td><td>&quot;cirPump2in&quot;.Valve</td><td>%I4.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>7</td><td>&quot;cirPump2in&quot;.Stop</td><td>%I4.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>8</td><td>&quot;cirPump2in&quot;.Feedback</td><td>%I4.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>9</td><td>&quot;mainPump1in&quot;.MCC</td><td>%I6.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>10</td><td>&quot;mainPump1in&quot;.Valve</td><td>%I6.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>11</td><td>&quot;mainPump1in&quot;.Stop</td><td>%I6.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>12</td><td>&quot;mainPump1in&quot;.Feedback</td><td>%I6.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>13</td><td>&quot;mainPump2in&quot;.MCC</td><td>%I8.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>14</td><td>&quot;mainPump2in&quot;.Valve</td><td>%I8.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>15</td><td>&quot;mainPump2in&quot;.Stop</td><td>%I8.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>16</td><td>&quot;mainPump2in&quot;.Feedback</td><td>%I8.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr><tr><td>17</td><td>&quot;mainPump3in&quot;.MCC</td><td>%I10.0</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：MCC 准备好</td><td></td></tr><tr><td>18</td><td>&quot;mainPump3in&quot;.Valve</td><td>%I10.2</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>1：吸入侧手阀打开</td><td></td></tr><tr><td>19</td><td>&quot;mainPump3in&quot;.Stop</td><td>%I10.4</td><td>布尔型</td><td>FALSE</td><td>TRUE</td><td></td><td></td><td>0：操作台停止</td><td></td></tr><tr><td>20</td><td>&quot;mainPump3in&quot;.Feedback</td><td>%I10.1</td><td>布尔型</td><td>FALSE</td><td>FALSE</td><td></td><td></td><td>1：电机运行正常反馈</td><td></td></tr></table>",
+     "inline_formula_mixed": false,
+     "label": "table",
+     "order": 1,
+     "regions": [
+      [
+       0,
+       3,
+       1924,
+       991
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1896,
+      98,
+      1919,
+      238
+     ],
+     "content": "测试\n\n任务",
+     "inline_formula_mixed": false,
+     "label": "aside_text",
+     "order": 2,
+     "regions": [
+      [
+       1896,
+       98,
+       1919,
+       238
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      33,
+      1006,
+      506,
+      1028
+     ],
+     "content": "Portal 视图 总览 操作台与工况 泵物理仿真",
+     "inline_formula_mixed": false,
+     "label": "footer",
+     "order": 3,
+     "regions": [
+      [
+       33,
+       1006,
+       506,
+       1028
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1559,
+      1007,
+      1925,
+      1028
+     ],
+     "content": "已通过地址 IP=192.168.0.1 连接到 P...",
+     "inline_formula_mixed": false,
+     "label": "footer",
+     "order": 4,
+     "regions": [
+      [
+       1559,
+       1007,
+       1925,
+       1028
+      ]
+     ],
+     "status": "ok"
+    }
+   ],
+   "page_index": 0
+  }
+ ]
+}

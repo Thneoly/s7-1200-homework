@@ -1,0 +1,628 @@
+{
+ "elapsed_sec": 30.9,
+ "finish": "ok",
+ "granularity": "region",
+ "markdown": "Demo - Instances\r\n\r\n![image](imgs/input/003_img_in_image_box_9_105_39_134.png)\r\n\r\n> 通信模式： PLCSIM Softbus (仅限内部) TCP/IP 单适配器 TCP/IP 多适配器\r\n\r\n![image](imgs/input/006_img_in_image_box_74_201_109_229.png)\r\n\r\nHM1\r\n\r\nPLC_1 [S7_1200]\r\n\r\n## RUN\r\n\r\n![image](imgs/input/010_img_in_image_box_364_201_390_229.png)\r\n\r\nRUN / STOP [X1]: 192.168.0.1\r\n\r\nERROR\r\n\r\nMAINT\r\n\r\n![image](imgs/input/012_img_in_image_box_309_373_385_409.png)\r\n\r\n实时实例\r\n\r\n属性\r\n\r\n![image](imgs/input/015_img_in_image_box_1021_104_1041_147.png)\r\n\r\n## S7-1500\r\n\r\nS7-1500、S7-1500C（固件版本 2.0 及更高版本）的仿真\r\n\r\n![image](imgs/input/018_img_in_image_box_1020_224_1047_245.png)\r\n\r\n## S7-1200\r\n\r\nS7-1200 CPU 的仿真，固件版本 4.0 及更高版本\r\n\r\n![image](imgs/input/021_img_in_image_box_1021_346_1047_370.png)\r\n\r\n## ET200 SP\r\n\r\nET200 SP CPU 的仿真，固件版本 2.0 及更高版本\r\n\r\n![image](imgs/input/024_img_in_image_box_1021_469_1044_483.png)\r\n\r\n## ET200 Pro\r\n\r\nET200 Pro CPU 的仿真，固件版本 2.8 及更高版本\r\n\r\n![image](imgs/input/027_img_in_image_box_1019_587_1049_616.png)\r\n\r\n## S7-1500 R/H\r\n\r\nS7-1500 R/H CPU 的仿真，固件版本 2.8 及更高版本",
+ "pages": [
+  {
+   "blocks": [
+    {
+     "bbox": [
+      70,
+      15,
+      291,
+      34
+     ],
+     "content": "SIEMENS S7-PLCSIM V18",
+     "inline_formula_mixed": false,
+     "label": "header",
+     "order": 0,
+     "regions": [
+      [
+       70,
+       15,
+       291,
+       34
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1171,
+      13,
+      1371,
+      32
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "header_image",
+     "order": 1,
+     "regions": [
+      [
+       1171,
+       13,
+       1371,
+       32
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      70,
+      57,
+      204,
+      75
+     ],
+     "content": "Demo - Instances",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 2,
+     "regions": [
+      [
+       70,
+       57,
+       204,
+       75
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      9,
+      105,
+      39,
+      134
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 3,
+     "regions": [
+      [
+       9,
+       105,
+       39,
+       134
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      8,
+      151,
+      40,
+      184
+     ],
+     "content": "> 通信模式： PLCSIM Softbus (仅限内部) TCP/IP 单适配器 TCP/IP 多适配器",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 4,
+     "regions": [
+      [
+       8,
+       151,
+       40,
+       184
+      ],
+      [
+       68,
+       106,
+       733,
+       130
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      74,
+      201,
+      109,
+      229
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 6,
+     "regions": [
+      [
+       74,
+       201,
+       109,
+       229
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      119,
+      204,
+      156,
+      226
+     ],
+     "content": "HM1",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 7,
+     "regions": [
+      [
+       119,
+       204,
+       156,
+       226
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      74,
+      248,
+      184,
+      269
+     ],
+     "content": "PLC_1 [S7_1200]",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 8,
+     "regions": [
+      [
+       74,
+       248,
+       184,
+       269
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      70,
+      168,
+      101,
+      184
+     ],
+     "content": "RUN",
+     "inline_formula_mixed": false,
+     "label": "paragraph_title",
+     "order": 9,
+     "regions": [
+      [
+       70,
+       168,
+       101,
+       184
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      364,
+      201,
+      390,
+      229
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 10,
+     "regions": [
+      [
+       364,
+       201,
+       390,
+       229
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      73,
+      291,
+      333,
+      346
+     ],
+     "content": "RUN / STOP [X1]: 192.168.0.1\n\nERROR\n\nMAINT",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 11,
+     "regions": [
+      [
+       73,
+       291,
+       333,
+       346
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      309,
+      373,
+      385,
+      409
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 12,
+     "regions": [
+      [
+       309,
+       373,
+       385,
+       409
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      1114,
+      60,
+      1175,
+      78
+     ],
+     "content": "实时实例",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 13,
+     "regions": [
+      [
+       1114,
+       60,
+       1175,
+       78
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1216,
+      60,
+      1250,
+      78
+     ],
+     "content": "属性",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 14,
+     "regions": [
+      [
+       1216,
+       60,
+       1250,
+       78
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1021,
+      104,
+      1041,
+      147
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 15,
+     "regions": [
+      [
+       1021,
+       104,
+       1041,
+       147
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      1051,
+      107,
+      1115,
+      124
+     ],
+     "content": "S7-1500",
+     "inline_formula_mixed": false,
+     "label": "paragraph_title",
+     "order": 16,
+     "regions": [
+      [
+       1051,
+       107,
+       1115,
+       124
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1049,
+      139,
+      1311,
+      172
+     ],
+     "content": "S7-1500、S7-1500C（固件版本 2.0 及更高版本）的仿真",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 17,
+     "regions": [
+      [
+       1049,
+       139,
+       1311,
+       172
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1020,
+      224,
+      1047,
+      245
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 18,
+     "regions": [
+      [
+       1020,
+       224,
+       1047,
+       245
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      1054,
+      227,
+      1118,
+      245
+     ],
+     "content": "S7-1200",
+     "inline_formula_mixed": false,
+     "label": "paragraph_title",
+     "order": 19,
+     "regions": [
+      [
+       1054,
+       227,
+       1118,
+       245
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1052,
+      259,
+      1310,
+      277
+     ],
+     "content": "S7-1200 CPU 的仿真，固件版本 4.0 及更高版本",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 20,
+     "regions": [
+      [
+       1052,
+       259,
+       1310,
+       277
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1021,
+      346,
+      1047,
+      370
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 21,
+     "regions": [
+      [
+       1021,
+       346,
+       1047,
+       370
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      1055,
+      348,
+      1127,
+      366
+     ],
+     "content": "ET200 SP",
+     "inline_formula_mixed": false,
+     "label": "paragraph_title",
+     "order": 22,
+     "regions": [
+      [
+       1055,
+       348,
+       1127,
+       366
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1055,
+      381,
+      1315,
+      398
+     ],
+     "content": "ET200 SP CPU 的仿真，固件版本 2.0 及更高版本",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 23,
+     "regions": [
+      [
+       1055,
+       381,
+       1315,
+       398
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1021,
+      469,
+      1044,
+      483
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 24,
+     "regions": [
+      [
+       1021,
+       469,
+       1044,
+       483
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      1050,
+      469,
+      1129,
+      487
+     ],
+     "content": "ET200 Pro",
+     "inline_formula_mixed": false,
+     "label": "paragraph_title",
+     "order": 25,
+     "regions": [
+      [
+       1050,
+       469,
+       1129,
+       487
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1050,
+      502,
+      1315,
+      519
+     ],
+     "content": "ET200 Pro CPU 的仿真，固件版本 2.8 及更高版本",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 26,
+     "regions": [
+      [
+       1050,
+       502,
+       1315,
+       519
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1019,
+      587,
+      1049,
+      616
+     ],
+     "content": "",
+     "inline_formula_mixed": false,
+     "label": "image",
+     "order": 27,
+     "regions": [
+      [
+       1019,
+       587,
+       1049,
+       616
+      ]
+     ],
+     "status": "skipped_no_vlm"
+    },
+    {
+     "bbox": [
+      1056,
+      590,
+      1149,
+      609
+     ],
+     "content": "S7-1500 R/H",
+     "inline_formula_mixed": false,
+     "label": "paragraph_title",
+     "order": 28,
+     "regions": [
+      [
+       1056,
+       590,
+       1149,
+       609
+      ]
+     ],
+     "status": "ok"
+    },
+    {
+     "bbox": [
+      1053,
+      623,
+      1322,
+      655
+     ],
+     "content": "S7-1500 R/H CPU 的仿真，固件版本 2.8 及更高版本",
+     "inline_formula_mixed": false,
+     "label": "text",
+     "order": 29,
+     "regions": [
+      [
+       1053,
+       623,
+       1322,
+       655
+      ]
+     ],
+     "status": "ok"
+    }
+   ],
+   "page_index": 0
+  }
+ ]
+}

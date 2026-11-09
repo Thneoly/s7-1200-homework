@@ -1,0 +1,727 @@
+{
+  "image_id": "input",
+  "image_width": 1380,
+  "image_height": 775,
+  "num_blocks": 29,
+  "png_save_sec": 0.011566,
+  "blocks": [
+    {
+      "block_id": 0,
+      "label": "header",
+      "bbox": [
+        70,
+        15,
+        291,
+        34
+      ],
+      "regions": [
+        [
+          70,
+          15,
+          291,
+          34
+        ]
+      ],
+      "order": 0,
+      "score": 0.58854,
+      "crop_filename": "000_header.png",
+      "crop_width": 221,
+      "crop_height": 19,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 1,
+      "label": "header_image",
+      "bbox": [
+        1171,
+        13,
+        1371,
+        32
+      ],
+      "regions": [
+        [
+          1171,
+          13,
+          1371,
+          32
+        ]
+      ],
+      "order": 1,
+      "score": 0.462336,
+      "crop_filename": "001_header_image.png",
+      "crop_width": 200,
+      "crop_height": 19,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 2,
+      "label": "text",
+      "bbox": [
+        70,
+        57,
+        204,
+        75
+      ],
+      "regions": [
+        [
+          70,
+          57,
+          204,
+          75
+        ]
+      ],
+      "order": 2,
+      "score": 0.506849,
+      "crop_filename": "002_text.png",
+      "crop_width": 134,
+      "crop_height": 18,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 3,
+      "label": "image",
+      "bbox": [
+        9,
+        105,
+        39,
+        134
+      ],
+      "regions": [
+        [
+          9,
+          105,
+          39,
+          134
+        ]
+      ],
+      "order": 3,
+      "score": 0.331867,
+      "crop_filename": "003_image.png",
+      "crop_width": 30,
+      "crop_height": 29,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 4,
+      "label": "text",
+      "bbox": [
+        8,
+        151,
+        40,
+        184
+      ],
+      "regions": [
+        [
+          8,
+          151,
+          40,
+          184
+        ],
+        [
+          68,
+          106,
+          733,
+          130
+        ]
+      ],
+      "order": 4,
+      "score": 0.388973,
+      "crop_filename": "004_text.png",
+      "crop_width": 665,
+      "crop_height": 57,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 6,
+      "label": "image",
+      "bbox": [
+        74,
+        201,
+        109,
+        229
+      ],
+      "regions": [
+        [
+          74,
+          201,
+          109,
+          229
+        ]
+      ],
+      "order": 6,
+      "score": 0.542044,
+      "crop_filename": "006_image.png",
+      "crop_width": 35,
+      "crop_height": 28,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 7,
+      "label": "text",
+      "bbox": [
+        120,
+        204,
+        156,
+        226
+      ],
+      "regions": [
+        [
+          120,
+          204,
+          156,
+          226
+        ]
+      ],
+      "order": 7,
+      "score": 0.334633,
+      "crop_filename": "007_text.png",
+      "crop_width": 36,
+      "crop_height": 22,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 8,
+      "label": "text",
+      "bbox": [
+        74,
+        248,
+        184,
+        269
+      ],
+      "regions": [
+        [
+          74,
+          248,
+          184,
+          269
+        ]
+      ],
+      "order": 8,
+      "score": 0.71277,
+      "crop_filename": "008_text.png",
+      "crop_width": 110,
+      "crop_height": 21,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 9,
+      "label": "paragraph_title",
+      "bbox": [
+        70,
+        168,
+        101,
+        184
+      ],
+      "regions": [
+        [
+          70,
+          168,
+          101,
+          184
+        ]
+      ],
+      "order": 9,
+      "score": 0.466336,
+      "crop_filename": "009_paragraph_title.png",
+      "crop_width": 31,
+      "crop_height": 16,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 10,
+      "label": "image",
+      "bbox": [
+        364,
+        201,
+        390,
+        229
+      ],
+      "regions": [
+        [
+          364,
+          201,
+          390,
+          229
+        ]
+      ],
+      "order": 10,
+      "score": 0.327587,
+      "crop_filename": "010_image.png",
+      "crop_width": 26,
+      "crop_height": 28,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 11,
+      "label": "text",
+      "bbox": [
+        73,
+        291,
+        333,
+        346
+      ],
+      "regions": [
+        [
+          73,
+          291,
+          333,
+          346
+        ]
+      ],
+      "order": 11,
+      "score": 0.463737,
+      "crop_filename": "011_text.png",
+      "crop_width": 260,
+      "crop_height": 55,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 12,
+      "label": "image",
+      "bbox": [
+        309,
+        373,
+        385,
+        409
+      ],
+      "regions": [
+        [
+          309,
+          373,
+          385,
+          409
+        ]
+      ],
+      "order": 12,
+      "score": 0.440922,
+      "crop_filename": "012_image.png",
+      "crop_width": 76,
+      "crop_height": 36,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 13,
+      "label": "text",
+      "bbox": [
+        1114,
+        60,
+        1175,
+        78
+      ],
+      "regions": [
+        [
+          1114,
+          60,
+          1175,
+          78
+        ]
+      ],
+      "order": 13,
+      "score": 0.353548,
+      "crop_filename": "013_text.png",
+      "crop_width": 61,
+      "crop_height": 18,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 14,
+      "label": "text",
+      "bbox": [
+        1216,
+        60,
+        1250,
+        78
+      ],
+      "regions": [
+        [
+          1216,
+          60,
+          1250,
+          78
+        ]
+      ],
+      "order": 14,
+      "score": 0.321037,
+      "crop_filename": "014_text.png",
+      "crop_width": 34,
+      "crop_height": 18,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 15,
+      "label": "image",
+      "bbox": [
+        1021,
+        104,
+        1041,
+        147
+      ],
+      "regions": [
+        [
+          1021,
+          104,
+          1041,
+          147
+        ]
+      ],
+      "order": 15,
+      "score": 0.512512,
+      "crop_filename": "015_image.png",
+      "crop_width": 20,
+      "crop_height": 43,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 16,
+      "label": "paragraph_title",
+      "bbox": [
+        1051,
+        107,
+        1115,
+        124
+      ],
+      "regions": [
+        [
+          1051,
+          107,
+          1115,
+          124
+        ]
+      ],
+      "order": 16,
+      "score": 0.651789,
+      "crop_filename": "016_paragraph_title.png",
+      "crop_width": 64,
+      "crop_height": 17,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 17,
+      "label": "text",
+      "bbox": [
+        1049,
+        139,
+        1311,
+        172
+      ],
+      "regions": [
+        [
+          1049,
+          139,
+          1311,
+          172
+        ]
+      ],
+      "order": 17,
+      "score": 0.831865,
+      "crop_filename": "017_text.png",
+      "crop_width": 262,
+      "crop_height": 33,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 18,
+      "label": "image",
+      "bbox": [
+        1020,
+        224,
+        1047,
+        245
+      ],
+      "regions": [
+        [
+          1020,
+          224,
+          1047,
+          245
+        ]
+      ],
+      "order": 18,
+      "score": 0.640482,
+      "crop_filename": "018_image.png",
+      "crop_width": 27,
+      "crop_height": 21,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 19,
+      "label": "paragraph_title",
+      "bbox": [
+        1054,
+        227,
+        1118,
+        245
+      ],
+      "regions": [
+        [
+          1054,
+          227,
+          1118,
+          245
+        ]
+      ],
+      "order": 19,
+      "score": 0.560513,
+      "crop_filename": "019_paragraph_title.png",
+      "crop_width": 64,
+      "crop_height": 18,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 20,
+      "label": "text",
+      "bbox": [
+        1052,
+        259,
+        1310,
+        277
+      ],
+      "regions": [
+        [
+          1052,
+          259,
+          1310,
+          277
+        ]
+      ],
+      "order": 20,
+      "score": 0.818818,
+      "crop_filename": "020_text.png",
+      "crop_width": 258,
+      "crop_height": 18,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 21,
+      "label": "image",
+      "bbox": [
+        1021,
+        346,
+        1047,
+        370
+      ],
+      "regions": [
+        [
+          1021,
+          346,
+          1047,
+          370
+        ]
+      ],
+      "order": 21,
+      "score": 0.630239,
+      "crop_filename": "021_image.png",
+      "crop_width": 26,
+      "crop_height": 24,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 22,
+      "label": "paragraph_title",
+      "bbox": [
+        1055,
+        348,
+        1127,
+        366
+      ],
+      "regions": [
+        [
+          1055,
+          348,
+          1127,
+          366
+        ]
+      ],
+      "order": 22,
+      "score": 0.736111,
+      "crop_filename": "022_paragraph_title.png",
+      "crop_width": 72,
+      "crop_height": 18,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 23,
+      "label": "text",
+      "bbox": [
+        1055,
+        381,
+        1315,
+        398
+      ],
+      "regions": [
+        [
+          1055,
+          381,
+          1315,
+          398
+        ]
+      ],
+      "order": 23,
+      "score": 0.812606,
+      "crop_filename": "023_text.png",
+      "crop_width": 260,
+      "crop_height": 17,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 24,
+      "label": "image",
+      "bbox": [
+        1021,
+        469,
+        1044,
+        483
+      ],
+      "regions": [
+        [
+          1021,
+          469,
+          1044,
+          483
+        ]
+      ],
+      "order": 24,
+      "score": 0.369961,
+      "crop_filename": "024_image.png",
+      "crop_width": 23,
+      "crop_height": 14,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 25,
+      "label": "paragraph_title",
+      "bbox": [
+        1050,
+        469,
+        1129,
+        487
+      ],
+      "regions": [
+        [
+          1050,
+          469,
+          1129,
+          487
+        ]
+      ],
+      "order": 25,
+      "score": 0.583885,
+      "crop_filename": "025_paragraph_title.png",
+      "crop_width": 79,
+      "crop_height": 18,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 26,
+      "label": "text",
+      "bbox": [
+        1050,
+        502,
+        1315,
+        519
+      ],
+      "regions": [
+        [
+          1050,
+          502,
+          1315,
+          519
+        ]
+      ],
+      "order": 26,
+      "score": 0.793044,
+      "crop_filename": "026_text.png",
+      "crop_width": 265,
+      "crop_height": 17,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 27,
+      "label": "image",
+      "bbox": [
+        1019,
+        587,
+        1049,
+        616
+      ],
+      "regions": [
+        [
+          1019,
+          587,
+          1049,
+          616
+        ]
+      ],
+      "order": 27,
+      "score": 0.686365,
+      "crop_filename": "027_image.png",
+      "crop_width": 30,
+      "crop_height": 29,
+      "skip_vlm": true
+    },
+    {
+      "block_id": 28,
+      "label": "paragraph_title",
+      "bbox": [
+        1056,
+        590,
+        1149,
+        609
+      ],
+      "regions": [
+        [
+          1056,
+          590,
+          1149,
+          609
+        ]
+      ],
+      "order": 28,
+      "score": 0.70223,
+      "crop_filename": "028_paragraph_title.png",
+      "crop_width": 93,
+      "crop_height": 19,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 29,
+      "label": "text",
+      "bbox": [
+        1053,
+        623,
+        1322,
+        655
+      ],
+      "regions": [
+        [
+          1053,
+          623,
+          1322,
+          655
+        ]
+      ],
+      "order": 29,
+      "score": 0.852482,
+      "crop_filename": "029_text.png",
+      "crop_width": 269,
+      "crop_height": 32,
+      "skip_vlm": false
+    }
+  ],
+  "source": {
+    "type": "image",
+    "path": "C:\\Users\\45110\\AppData\\Local\\Temp\\ocrsvc-1794024628700\\input.png",
+    "relative_path": "input.png",
+    "raw_image_id": "input",
+    "original_stem": "input",
+    "page_index": null
+  },
+  "upright": {
+    "deskew": 0.0,
+    "label": 0,
+    "score": 0.9228,
+    "deskew_search": "straight",
+    "correction": 0.0,
+    "applied": false
+  }
+}

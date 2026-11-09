@@ -1,0 +1,169 @@
+{
+  "image_id": "input",
+  "image_width": 1928,
+  "image_height": 1040,
+  "num_blocks": 6,
+  "png_save_sec": 0.272308,
+  "blocks": [
+    {
+      "block_id": 0,
+      "label": "text",
+      "bbox": [
+        0,
+        3,
+        654,
+        20
+      ],
+      "regions": [
+        [
+          0,
+          3,
+          654,
+          20
+        ]
+      ],
+      "order": 0,
+      "score": 0.377271,
+      "crop_filename": "000_text.png",
+      "crop_width": 654,
+      "crop_height": 17,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 1,
+      "label": "number",
+      "bbox": [
+        1870,
+        4,
+        1920,
+        19
+      ],
+      "regions": [
+        [
+          1870,
+          4,
+          1920,
+          19
+        ]
+      ],
+      "order": 1,
+      "score": 0.378374,
+      "crop_filename": "001_number.png",
+      "crop_width": 50,
+      "crop_height": 15,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 2,
+      "label": "text",
+      "bbox": [
+        7,
+        28,
+        504,
+        45
+      ],
+      "regions": [
+        [
+          7,
+          28,
+          504,
+          45
+        ]
+      ],
+      "order": 2,
+      "score": 0.326013,
+      "crop_filename": "002_text.png",
+      "crop_width": 497,
+      "crop_height": 17,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 3,
+      "label": "table",
+      "bbox": [
+        0,
+        41,
+        1922,
+        1027
+      ],
+      "regions": [
+        [
+          0,
+          41,
+          1922,
+          1027
+        ]
+      ],
+      "order": 3,
+      "score": 0.846841,
+      "crop_filename": "003_table.png",
+      "crop_width": 1922,
+      "crop_height": 986,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 4,
+      "label": "text",
+      "bbox": [
+        35,
+        1007,
+        389,
+        1027
+      ],
+      "regions": [
+        [
+          35,
+          1007,
+          389,
+          1027
+        ]
+      ],
+      "order": 4,
+      "score": 0.310521,
+      "crop_filename": "004_text.png",
+      "crop_width": 354,
+      "crop_height": 20,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 5,
+      "label": "footer",
+      "bbox": [
+        1561,
+        1007,
+        1924,
+        1028
+      ],
+      "regions": [
+        [
+          1561,
+          1007,
+          1924,
+          1028
+        ]
+      ],
+      "order": 5,
+      "score": 0.62039,
+      "crop_filename": "005_footer.png",
+      "crop_width": 363,
+      "crop_height": 21,
+      "skip_vlm": false
+    }
+  ],
+  "source": {
+    "type": "image",
+    "path": "C:\\Users\\45110\\AppData\\Local\\Temp\\ocrsvc-1794024594796\\input.png",
+    "relative_path": "input.png",
+    "raw_image_id": "input",
+    "original_stem": "input",
+    "page_index": null
+  },
+  "upright": {
+    "deskew": 0.0,
+    "label": 0,
+    "score": 0.9262,
+    "deskew_search": "straight",
+    "correction": 0.0,
+    "applied": false
+  }
+}

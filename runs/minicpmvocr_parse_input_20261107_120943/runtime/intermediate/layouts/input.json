@@ -1,0 +1,68 @@
+{
+  "image_id": "input",
+  "image_width": 517,
+  "image_height": 141,
+  "num_blocks": 2,
+  "png_save_sec": 0.001107,
+  "blocks": [
+    {
+      "block_id": 0,
+      "label": "text",
+      "bbox": [
+        8,
+        8,
+        125,
+        41
+      ],
+      "regions": [
+        [
+          8,
+          8,
+          125,
+          41
+        ]
+      ],
+      "order": 0,
+      "score": 0.68767,
+      "crop_filename": "000_text.png",
+      "crop_width": 117,
+      "crop_height": 33,
+      "skip_vlm": false
+    },
+    {
+      "block_id": 1,
+      "label": "text",
+      "bbox": [
+        0,
+        51,
+        517,
+        137
+      ],
+      "regions": [
+        [
+          0,
+          51,
+          517,
+          137
+        ]
+      ],
+      "order": 1,
+      "score": 0.619986,
+      "crop_filename": "001_text.png",
+      "crop_width": 517,
+      "crop_height": 86,
+      "skip_vlm": false
+    }
+  ],
+  "source": {
+    "type": "image",
+    "path": "C:\\Users\\45110\\AppData\\Local\\Temp\\ocrsvc-1794024583567\\input.png",
+    "relative_path": "input.png",
+    "raw_image_id": "input",
+    "original_stem": "input",
+    "page_index": null
+  },
+  "upright": {
+    "gated": true
+  }
+}

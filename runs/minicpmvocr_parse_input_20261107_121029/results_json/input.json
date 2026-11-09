@@ -1,0 +1,470 @@
+{
+  "image_id": "input",
+  "image_width": 1380,
+  "image_height": 775,
+  "source": {
+    "type": "image",
+    "path": "C:\\Users\\45110\\AppData\\Local\\Temp\\ocrsvc-1794024628700\\input.png",
+    "relative_path": "input.png",
+    "raw_image_id": "input",
+    "original_stem": "input",
+    "page_index": null
+  },
+  "crop_blocks": [
+    {
+      "label": "header",
+      "order": 0,
+      "bbox": [
+        70,
+        15,
+        291,
+        34
+      ],
+      "crop_filename": "000_header.png",
+      "status": "ok",
+      "content": "SIEMENS S7-PLCSIM V18",
+      "raw_content": "SIEMENS S7-PLCSIM V18",
+      "inline_formula_mixed": false,
+      "output_token_count": 13
+    },
+    {
+      "label": "header_image",
+      "order": 1,
+      "bbox": [
+        1171,
+        13,
+        1371,
+        32
+      ],
+      "crop_filename": "001_header_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": ""
+    },
+    {
+      "label": "text",
+      "order": 2,
+      "bbox": [
+        70,
+        57,
+        204,
+        75
+      ],
+      "crop_filename": "002_text.png",
+      "status": "ok",
+      "content": "Demo - Instances",
+      "raw_content": "Demo - Instances",
+      "inline_formula_mixed": false,
+      "output_token_count": 5
+    },
+    {
+      "label": "image",
+      "order": 3,
+      "bbox": [
+        9,
+        105,
+        39,
+        134
+      ],
+      "crop_filename": "003_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/003_img_in_image_box_9_105_39_134.png"
+    },
+    {
+      "label": "text",
+      "order": 4,
+      "bbox": [
+        8,
+        151,
+        40,
+        184
+      ],
+      "crop_filename": "004_text.png",
+      "status": "ok",
+      "content": "> 通信模式： PLCSIM Softbus (仅限内部) TCP/IP 单适配器 TCP/IP 多适配器",
+      "raw_content": "> 通信模式： PLCSIM Softbus (仅限内部) TCP/IP 单适配器 TCP/IP 多适配器",
+      "inline_formula_mixed": false,
+      "output_token_count": 27
+    },
+    {
+      "label": "image",
+      "order": 6,
+      "bbox": [
+        74,
+        201,
+        109,
+        229
+      ],
+      "crop_filename": "006_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/006_img_in_image_box_74_201_109_229.png"
+    },
+    {
+      "label": "text",
+      "order": 7,
+      "bbox": [
+        120,
+        204,
+        156,
+        226
+      ],
+      "crop_filename": "007_text.png",
+      "status": "ok",
+      "content": "HM1",
+      "raw_content": "HM1",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 8,
+      "bbox": [
+        74,
+        248,
+        184,
+        269
+      ],
+      "crop_filename": "008_text.png",
+      "status": "ok",
+      "content": "PLC_1 [S7_1200]",
+      "raw_content": "PLC_1 [S7_1200]",
+      "inline_formula_mixed": false,
+      "output_token_count": 14
+    },
+    {
+      "label": "paragraph_title",
+      "order": 9,
+      "bbox": [
+        70,
+        168,
+        101,
+        184
+      ],
+      "crop_filename": "009_paragraph_title.png",
+      "status": "ok",
+      "content": "RUN",
+      "raw_content": "RUN",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    },
+    {
+      "label": "image",
+      "order": 10,
+      "bbox": [
+        364,
+        201,
+        390,
+        229
+      ],
+      "crop_filename": "010_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/010_img_in_image_box_364_201_390_229.png"
+    },
+    {
+      "label": "text",
+      "order": 11,
+      "bbox": [
+        73,
+        291,
+        333,
+        346
+      ],
+      "crop_filename": "011_text.png",
+      "status": "ok",
+      "content": "RUN / STOP [X1]: 192.168.0.1\n\nERROR\n\nMAINT",
+      "raw_content": "RUN / STOP [X1]: 192.168.0.1\nERROR\nMAINT",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    },
+    {
+      "label": "image",
+      "order": 12,
+      "bbox": [
+        309,
+        373,
+        385,
+        409
+      ],
+      "crop_filename": "012_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/012_img_in_image_box_309_373_385_409.png"
+    },
+    {
+      "label": "text",
+      "order": 13,
+      "bbox": [
+        1114,
+        60,
+        1175,
+        78
+      ],
+      "crop_filename": "013_text.png",
+      "status": "ok",
+      "content": "实时实例",
+      "raw_content": "实时实例",
+      "inline_formula_mixed": false,
+      "output_token_count": 3
+    },
+    {
+      "label": "text",
+      "order": 14,
+      "bbox": [
+        1216,
+        60,
+        1250,
+        78
+      ],
+      "crop_filename": "014_text.png",
+      "status": "ok",
+      "content": "属性",
+      "raw_content": "属性",
+      "inline_formula_mixed": false,
+      "output_token_count": 2
+    },
+    {
+      "label": "image",
+      "order": 15,
+      "bbox": [
+        1021,
+        104,
+        1041,
+        147
+      ],
+      "crop_filename": "015_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/015_img_in_image_box_1021_104_1041_147.png"
+    },
+    {
+      "label": "paragraph_title",
+      "order": 16,
+      "bbox": [
+        1051,
+        107,
+        1115,
+        124
+      ],
+      "crop_filename": "016_paragraph_title.png",
+      "status": "ok",
+      "content": "S7-1500",
+      "raw_content": "S7-1500",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 17,
+      "bbox": [
+        1049,
+        139,
+        1311,
+        172
+      ],
+      "crop_filename": "017_text.png",
+      "status": "ok",
+      "content": "S7-1500、S7-1500C（固件版本 2.0 及更高版本）的仿真",
+      "raw_content": "S7-1500、S7-1500C（固件版本 2.0 及更高版本）的仿真",
+      "inline_formula_mixed": false,
+      "output_token_count": 31
+    },
+    {
+      "label": "image",
+      "order": 18,
+      "bbox": [
+        1020,
+        224,
+        1047,
+        245
+      ],
+      "crop_filename": "018_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/018_img_in_image_box_1020_224_1047_245.png"
+    },
+    {
+      "label": "paragraph_title",
+      "order": 19,
+      "bbox": [
+        1054,
+        227,
+        1118,
+        245
+      ],
+      "crop_filename": "019_paragraph_title.png",
+      "status": "ok",
+      "content": "S7-1200",
+      "raw_content": "S7-1200",
+      "inline_formula_mixed": false,
+      "output_token_count": 8
+    },
+    {
+      "label": "text",
+      "order": 20,
+      "bbox": [
+        1052,
+        259,
+        1310,
+        277
+      ],
+      "crop_filename": "020_text.png",
+      "status": "ok",
+      "content": "S7-1200 CPU 的仿真，固件版本 4.0 及更高版本",
+      "raw_content": "S7-1200 CPU 的仿真，固件版本 4.0 及更高版本",
+      "inline_formula_mixed": false,
+      "output_token_count": 23
+    },
+    {
+      "label": "image",
+      "order": 21,
+      "bbox": [
+        1021,
+        346,
+        1047,
+        370
+      ],
+      "crop_filename": "021_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/021_img_in_image_box_1021_346_1047_370.png"
+    },
+    {
+      "label": "paragraph_title",
+      "order": 22,
+      "bbox": [
+        1055,
+        348,
+        1127,
+        366
+      ],
+      "crop_filename": "022_paragraph_title.png",
+      "status": "ok",
+      "content": "ET200 SP",
+      "raw_content": "ET200 SP",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 23,
+      "bbox": [
+        1055,
+        381,
+        1315,
+        398
+      ],
+      "crop_filename": "023_text.png",
+      "status": "ok",
+      "content": "ET200 SP CPU 的仿真，固件版本 2.0 及更高版本",
+      "raw_content": "ET200 SP CPU 的仿真，固件版本 2.0 及更高版本",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "image",
+      "order": 24,
+      "bbox": [
+        1021,
+        469,
+        1044,
+        483
+      ],
+      "crop_filename": "024_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/024_img_in_image_box_1021_469_1044_483.png"
+    },
+    {
+      "label": "paragraph_title",
+      "order": 25,
+      "bbox": [
+        1050,
+        469,
+        1129,
+        487
+      ],
+      "crop_filename": "025_paragraph_title.png",
+      "status": "ok",
+      "content": "ET200 Pro",
+      "raw_content": "ET200 Pro",
+      "inline_formula_mixed": false,
+      "output_token_count": 6
+    },
+    {
+      "label": "text",
+      "order": 26,
+      "bbox": [
+        1050,
+        502,
+        1315,
+        519
+      ],
+      "crop_filename": "026_text.png",
+      "status": "ok",
+      "content": "ET200 Pro CPU 的仿真，固件版本 2.8 及更高版本",
+      "raw_content": "ET200 Pro CPU 的仿真，固件版本 2.8 及更高版本",
+      "inline_formula_mixed": false,
+      "output_token_count": 21
+    },
+    {
+      "label": "image",
+      "order": 27,
+      "bbox": [
+        1019,
+        587,
+        1049,
+        616
+      ],
+      "crop_filename": "027_image.png",
+      "status": "skipped_no_vlm",
+      "content": "",
+      "raw_content": "",
+      "image_path": "imgs/input/027_img_in_image_box_1019_587_1049_616.png"
+    },
+    {
+      "label": "paragraph_title",
+      "order": 28,
+      "bbox": [
+        1056,
+        590,
+        1149,
+        609
+      ],
+      "crop_filename": "028_paragraph_title.png",
+      "status": "ok",
+      "content": "S7-1500 R/H",
+      "raw_content": "S7-1500 R/H",
+      "inline_formula_mixed": false,
+      "output_token_count": 10
+    },
+    {
+      "label": "text",
+      "order": 29,
+      "bbox": [
+        1053,
+        623,
+        1322,
+        655
+      ],
+      "crop_filename": "029_text.png",
+      "status": "ok",
+      "content": "S7-1500 R/H CPU 的仿真，固件版本 2.8 及更高版本",
+      "raw_content": "S7-1500 R/H CPU 的仿真，固件版本 2.8 及更高版本",
+      "inline_formula_mixed": false,
+      "output_token_count": 25
+    }
+  ],
+  "markdown": "Demo - Instances\n\n![image](imgs/input/003_img_in_image_box_9_105_39_134.png)\n\n> 通信模式： PLCSIM Softbus (仅限内部) TCP/IP 单适配器 TCP/IP 多适配器\n\n![image](imgs/input/006_img_in_image_box_74_201_109_229.png)\n\nHM1\n\nPLC_1 [S7_1200]\n\n## RUN\n\n![image](imgs/input/010_img_in_image_box_364_201_390_229.png)\n\nRUN / STOP [X1]: 192.168.0.1\n\nERROR\n\nMAINT\n\n![image](imgs/input/012_img_in_image_box_309_373_385_409.png)\n\n实时实例\n\n属性\n\n![image](imgs/input/015_img_in_image_box_1021_104_1041_147.png)\n\n## S7-1500\n\nS7-1500、S7-1500C（固件版本 2.0 及更高版本）的仿真\n\n![image](imgs/input/018_img_in_image_box_1020_224_1047_245.png)\n\n## S7-1200\n\nS7-1200 CPU 的仿真，固件版本 4.0 及更高版本\n\n![image](imgs/input/021_img_in_image_box_1021_346_1047_370.png)\n\n## ET200 SP\n\nET200 SP CPU 的仿真，固件版本 2.0 及更高版本\n\n![image](imgs/input/024_img_in_image_box_1021_469_1044_483.png)\n\n## ET200 Pro\n\nET200 Pro CPU 的仿真，固件版本 2.8 及更高版本\n\n![image](imgs/input/027_img_in_image_box_1019_587_1049_616.png)\n\n## S7-1500 R/H\n\nS7-1500 R/H CPU 的仿真，固件版本 2.8 及更高版本",
+  "result_stage": "infer_final"
+}
