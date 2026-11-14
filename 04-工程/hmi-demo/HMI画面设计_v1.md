@@ -44,48 +44,50 @@ m_sysState(hydDB.sysState，配文本列表 0=待机 10=启动循环泵 20=启�
 只读显示：IO 域模式选"输出"；可写选"输入/输出"。
 设计原则注记：**点动（按下置位+释放复位）只用于模拟自复位按钮**——本设计唯一属此类的是泵 .Start（实验12，已划归监视表，%I 边沿写入不可靠），HMI 上不使用。
 
-## 3. 画面 1 主画面——元素对照表
+## 3. 画面 1 主画面——元素对照表（直连版：浏览到对应 PLC 路径）
 
-| 元素 | 控件 | 连接变量 | 事件/动作 |
+| 元素 | 控件 | **直连路径** | 事件/动作 |
 |---|---|---|---|
-| 状态显示 | IO 域(输出)+文本列表 | m_sysState | — |
-| 液位棒图 | 棒图(0-100) | m_levelValue | — |
-| 温度显示 | IO 域(输出,1位小数) | m_tempValue | — |
-| 加热器灯 | 圆+背景色 | m_heaterRun | — |
-| 冷却阀灯 | 圆+背景色 | m_cooling | — |
-| 循环泵灯×2 | 圆+背景色 | m_cir1Run / m_cir2Run | — |
-| 主泵灯×3 | 圆+背景色 | m_main1Run / m_main2Run / m_main3Run | — |
-| 隔离/泄压/冷却阀灯 | 圆+背景色 | m_isolation / m_relief / m_cooling | — |
-| 系统运行灯 | 圆+背景色 | m_runningLed | — |
-| **启动按钮** | 按钮 | cmd_systemRun | **单击→置位位** |
-| **停止按钮** | 按钮 | cmd_systemRun | **单击→复位位** |
+| 状态显示 | IO 域(输出)+文本列表 | **"hydDB".sysState** | — |
+| 液位棒图 | 棒图(0-100) | **"hydDB".levelValue** | — |
+| 温度显示 | IO 域(输出,1位小数) | **"hydDB".tempValue** | — |
+| 加热器灯 | 圆+背景色 | **"hydDB".heaterRun** | — |
+| 冷却阀灯 | 圆+背景色 | **"hydDB".coolingValveOpen** | — |
+| 循环泵灯×2 | 圆+背景色 | **"cirPump1Out".Run / "cirPump2Out".Run** | — |
+| 主泵灯×3 | 圆+背景色 | **"mainPump1Out".Run / "mainPump2Out".Run / "mainPump3Out".Run** | — |
+| 隔离/泄压/冷却阀灯 | 圆+背景色 | **"isolationValve" / "reliefValve" / "coolingValveOpen"** | — |
+| 系统运行灯 | 圆+背景色 | **"hydDB".systemRunningLed** | — |
+| **启动按钮** | 按钮 | **"hydHmi".systemRun** | **单击→置位位** |
+| **停止按钮** | 按钮 | **"hydHmi".systemRun** | **单击→复位位** |
 | 页切按钮×2 | 按钮 | — | 单击→切换画面（画面_2 / 画面_3）|
+
+> 命令一律 "hydHmi".xxx，监视一律 "hydDB".xxx / 输出全局量；**%I 全局量（systemRun/mainPressure/temp…）永远不连**（映像刷新弹回，Q14）。
 
 ## 4. 画面 2 泵组——元素对照表
 
-| 元素 | 控件 | 连接变量 | 事件/动作 |
+| 元素 | 控件 | **直连路径** | 事件/动作 |
 |---|---|---|---|
-| 泵健康默认 | 开关 | cmd_pumpSim | 点击取反 |
-| 反馈自动跟随 | 开关 | cmd_autoFeedback | 点击取反 |
-| 运行灯×5 | 圆+背景色 | m_cir1Run… m_main3Run | — |
+| 泵健康默认 | 开关 | **"hydHmi".pumpSim** | 点击取反 |
+| 反馈自动跟随 | 开关 | **"hydHmi".autoFeedback** | 点击取反 |
+| 运行灯×5 | 圆+背景色 | **"cirPump1Out".Run … "mainPump3Out".Run** | — |
 | 启动灯×5（可选） | 圆 | "xxxPumpNOut".RunLed | — |
 | 停止灯×5（可选） | 圆 | "xxxPumpNOut".StopLed | — |
 | 页切按钮×2 | 按钮 | — | 切换画面（画面_1 / 画面_3）|
 
 ## 5. 画面 3 工况实验台——元素对照表（演示主力）
 
-| 元素 | 控件 | 连接变量 | 事件/动作 |
+| 元素 | 控件 | **直连路径** | 事件/动作 |
 |---|---|---|---|
-| 温度原始值 | IO 域(输入/输出) | cmd_hmiTemp (0-27648) | 回车写入 |
-| 温度工程量 | IO 域(输出) | m_tempValue | — |
-| HH 连锁红灯 | 圆+背景色 | m_tempHHint | — |
-| 温度快捷×4 | 按钮 | cmd_hmiTemp | 单击→设置变量值 **9000/11000/17000/21000** |
-| 液位原始值 | IO 域(输入/输出) | cmd_hmiLevel | 回车写入 |
-| 液位工程量 | IO 域(输出) 或棒图 | m_levelValue | — |
-| LL 连锁红灯 | 圆+背景色 | m_levelLLint | — |
-| 液位快捷×3 | 按钮 | cmd_hmiLevel | 单击→设置变量值 **13000/14500/18000** |
-| **仿真工况源总开关** | 开关 | cmd_useSimAnalog | ⚠️ 不开则本画面所有写入无效（PLC 读物理 %IW）|
-| 开关排×6 | 开关 | cmd_mainPressure / cmd_cirPressure / cmd_tempHH / cmd_levelLL / cmd_heaterMCC / cmd_ledTest | 点击取反 |
+| 温度原始值 | IO 域(输入/输出) | **"hydHmi".hmiTemp** (0-27648) | 回车写入 |
+| 温度工程量 | IO 域(输出) | **"hydDB".tempValue** | — |
+| HH 连锁红灯 | 圆+背景色 | **"hydDB".tempHHinterlock** | — |
+| 温度快捷×4 | 按钮 | **"hydHmi".hmiTemp** | 单击→设置变量值 **9000/11000/17000/21000** |
+| 液位原始值 | IO 域(输入/输出) | **"hydHmi".hmiLevel** | 回车写入 |
+| 液位工程量 | IO 域(输出) 或棒图 | **"hydDB".levelValue** | — |
+| LL 连锁红灯 | 圆+背景色 | **"hydDB".levelLLinterlock** | — |
+| 液位快捷×3 | 按钮 | **"hydHmi".hmiLevel** | 单击→设置变量值 **13000/14500/18000** |
+| **仿真工况源总开关** | 开关 | **"hydHmi".useSimAnalog** | ⚠️ 不开则本画面所有写入无效（PLC 读物理 %IW）|
+| 开关排×6 | 开关 | **"hydHmi".mainPressure / .cirPressure / .tempHH / .levelLL / .heaterMCC / .ledTest** | 点击取反 |
 | 页切按钮×2 | 按钮 | — | 切换画面（画面_1 / 画面_2）|
 
 ## 6. 模拟运行
