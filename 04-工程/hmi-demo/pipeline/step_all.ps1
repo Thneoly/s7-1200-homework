@@ -16,6 +16,11 @@ $scl      = Join-Path $root 'HydControl_HMI.scl'
 
 if (-not (Test-Path $zapAscii)) { throw "archive copy not found: $zapAscii" }
 if (-not (Test-Path $scl))      { throw "scl not found: $scl" }
+# [1b] BOM check: TIA needs UTF-8 BOM or Chinese comments import as mojibake
+$sclBytes = [System.IO.File]::ReadAllBytes($scl)
+if (-not ($sclBytes.Length -ge 3 -and $sclBytes[0] -eq 0xEF -and $sclBytes[1] -eq 0xBB -and $sclBytes[2] -eq 0xBF)) {
+    throw 'SCL missing UTF-8 BOM - Chinese comments would be garbled in TIA'
+}
 Write-Host ("[1] archive: $zapAscii (" + (Get-Item $zapAscii).Length + " bytes), scl: $scl")
 if (-not (Test-Path (Join-Path $root $dirProj))) { New-Item -ItemType Directory (Join-Path $root $dirProj) | Out-Null }
 if (Test-Path $target) {
