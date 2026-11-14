@@ -110,17 +110,18 @@ HMI 元素最终都要落到 HMI 变量表的一条条目上——区别只是**
 | 状态显示 | **符号 IO 域(输出)** + 文本列表 sysStateText | **"hydDB".sysState** | — |
 | 液位棒图 | 棒图(0-100) | **"hydDB".levelValue** | — |
 | 温度显示 | IO 域(输出,1位小数) | **"hydDB".tempValue** | — |
-| 加热器灯 | 圆+背景色 | **"hydDB".heaterRun** | — |
-| 冷却阀灯 | 圆+背景色 | **"hydDB".coolingValveOpen** | — |
+| 加热器灯 | 圆+背景色 | **"heaterRun"**（全局 %Q1.0）| — |
+| 冷却阀灯 | 圆+背景色 | **"coolingValveOpen"**（全局 %Q1.1）| — |
 | 循环泵灯×2 | 圆+背景色 | **"cirPump1Out".Run / "cirPump2Out".Run** | — |
 | 主泵灯×3 | 圆+背景色 | **"mainPump1Out".Run / "mainPump2Out".Run / "mainPump3Out".Run** | — |
-| 隔离/泄压/冷却阀灯 | 圆+背景色 | **"isolationValve" / "reliefValve" / "coolingValveOpen"** | — |
-| 系统运行灯 | 圆+背景色 | **"hydDB".systemRunningLed** | — |
+| 隔离/泄压/冷却阀灯 | 圆+背景色 | **"isolationValve" / "reliefValve" / "coolingValveOpen"**（全局 %Q0.1/0.2/1.1）| — |
+| 系统运行灯 | 圆+背景色 | **"systemRunningLed"**（全局 %Q0.0）| — |
 | **启动按钮** | 按钮 | **"hydHmi".systemRun** | **单击→置位位** |
 | **停止按钮** | 按钮 | **"hydHmi".systemRun** | **单击→复位位** |
 | 页切按钮×2 | 按钮 | — | 单击→切换画面（画面_2 / 画面_3）|
 
-> 命令一律 "hydHmi".xxx，监视一律 "hydDB".xxx / 输出全局量；**%I 全局量（systemRun/mainPressure/temp…）永远不连**（映像刷新弹回，Q14）。
+> **三层铁律**（2026-11-14 定稿）：命令 → "hydHmi".xxx；显示 → **优先全局量**（泵/阀/加热器/灯等 %Q 输出），无全局对应才用 "hydDB".xxx（sysState/tempValue/levelValue/interlock 这些纯内部计算值）；**%I 全局量永远不连**（映像刷新弹回，Q14）。
+> 输出类显示统一用全局量的理由：层级一致（外部观察者看交付层）+ 契约稳定（%Q 地址是模板规定的，重构程序不变）+ 排查只查一处。
 
 ## 4. 画面 2 泵组——元素对照表
 
