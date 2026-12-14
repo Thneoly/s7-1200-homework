@@ -1,6 +1,6 @@
 # 作业二 PROFINET 通信及诊断 — 纯诊断版
 
-打开：TIA Portal V18 → `01_工程/HW2_PN/HW2_PN.ap18`
+打开：TIA Portal V18 → `01_工程/HW2_PN/HW2_PN_PRUNE.ap18`
 
 程序只使用 DeviceStates 和 ModuleStates 两条诊断指令，不含任何仿真辅助代码。
 

@@ -3,7 +3,7 @@
 | 项目 | 内容 |
 |---|---|
 | 题目 | 1# S7-1200 作为 PROFINET 控制器连接 ET200SP 分布式 IO，2# S7-1200 作为 PROFINET IO 设备 |
-| 工程 | `HW2_PN.ap18`（TIA Portal V18 Update 4） |
+| 工程 | `HW2_PN_PRUNE.ap18`（TIA Portal V18 Update 4） |
 | 软件 | STEP 7 Professional V18 UPD4 |
 | 日期 | 2026-12-13 |
 | 版本 | 纯诊断版（程序只含 DeviceStates / ModuleStates，无仿真辅助代码） |
