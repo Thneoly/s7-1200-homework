@@ -239,7 +239,7 @@ MODE = 1 是"已组态"，诊断不出故障。本作业一律用 2。
 
 | 项目 | 状态 | 说明 |
 |---|---|---|
-| 编译 | 待确认 | 程序由 Openness 导入，需在 TIA 界面"全部重建"确认 |
+| 编译 | ✅ | TIA 界面软件和硬件全部重建：两台 PLC 均 0 错误 |
 | 指令参数 | 正确 | DeviceStates / ModuleStates 的 LADDR、MODE、STATE 取值与西门子官方文档一致 |
 | c/d/e/f 故障态 | 未验证 | 无实机；PLCSIM 不仿真 PROFINET IO 的站故障 |
 | a、b 条 | 未操作 | 需网络中有真实设备 |
